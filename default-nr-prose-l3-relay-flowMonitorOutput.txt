@@ -1,0 +1,64 @@
+  Flow 1 (1.0.0.2 -> 7.0.0.3) UDP
+    Tx Packets: 500
+    Tx Bytes:   64000
+    TxOffered:  0.051200 Mbps
+    Rx Packets: 500
+    Rx Bytes:   64000
+    Throughput: 0.051200 Mbps
+    Mean delay:  0.780825 ms
+  Flow 2 (1.0.0.2 -> 7.0.0.2) UDP
+    Tx Packets: 500
+    Tx Bytes:   64000
+    TxOffered:  0.051200 Mbps
+    Rx Packets: 500
+    Rx Bytes:   64000
+    Throughput: 0.051200 Mbps
+    Mean delay:  0.966822 ms
+  Flow 3 (7.0.0.5 -> 1.0.0.2) UDP
+    Tx Packets: 500
+    Tx Bytes:   64000
+    TxOffered:  0.051200 Mbps
+    Rx Packets: 491
+    Rx Bytes:   62848
+    Throughput: 0.050278 Mbps
+    Mean delay:  11.772557 ms
+  Flow 4 (7.0.0.4 -> 1.0.0.2) UDP
+    Tx Packets: 497
+    Tx Bytes:   63616
+    TxOffered:  0.050893 Mbps
+    Rx Packets: 453
+    Rx Bytes:   57984
+    Throughput: 0.046387 Mbps
+    Mean delay:  39.896209 ms
+  Flow 5 (7.0.0.2 -> 1.0.0.2) UDP
+    Tx Packets: 497
+    Tx Bytes:   63616
+    TxOffered:  0.050893 Mbps
+    Rx Packets: 496
+    Rx Bytes:   63488
+    Throughput: 0.050790 Mbps
+    Mean delay:  2.355992 ms
+  Flow 6 (1.0.0.2 -> 7.0.0.4) UDP
+    Tx Packets: 496
+    Tx Bytes:   63488
+    TxOffered:  0.050790 Mbps
+    Rx Packets: 466
+    Rx Bytes:   59648
+    Throughput: 0.047718 Mbps
+    Mean delay:  25.370348 ms
+  Flow 7 (1.0.0.2 -> 7.0.0.5) UDP
+    Tx Packets: 496
+    Tx Bytes:   63488
+    TxOffered:  0.050790 Mbps
+    Rx Packets: 482
+    Rx Bytes:   61696
+    Throughput: 0.049357 Mbps
+    Mean delay:  13.005169 ms
+  Flow 8 (7.0.0.3 -> 1.0.0.2) UDP
+    Tx Packets: 496
+    Tx Bytes:   63488
+    TxOffered:  0.050790 Mbps
+    Rx Packets: 495
+    Rx Bytes:   63360
+    Throughput: 0.050688 Mbps
+    Mean delay:  2.633130 ms

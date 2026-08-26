@@ -1,0 +1,17 @@
+Time (s)	TX/RX	senderL2Id	receiverL2Id	DiscType	DiscModel	ContentType	Content
+2	TX	1	100	Open	ModelA	Announcement	1
+2	TX	2	200	Open	ModelA	Announcement	2
+2.00508214	RX	2	1	Open	ModelA	Announcement	2
+2.00683214	RX	1	2	Open	ModelA	Announcement	1
+4	TX	1	100	Open	ModelA	Announcement	1
+4	TX	2	200	Open	ModelA	Announcement	2
+4.00633214	RX	2	1	Open	ModelA	Announcement	2
+4.00658214	RX	1	2	Open	ModelA	Announcement	1
+6	TX	1	100	Open	ModelA	Announcement	1
+6	TX	2	200	Open	ModelA	Announcement	2
+6.00133214	RX	1	2	Open	ModelA	Announcement	1
+6.00233214	RX	2	1	Open	ModelA	Announcement	2
+8	TX	1	100	Open	ModelA	Announcement	1
+8	TX	2	200	Open	ModelA	Announcement	2
+8.00158214	RX	1	2	Open	ModelA	Announcement	1
+8.00483214	RX	2	1	Open	ModelA	Announcement	2
